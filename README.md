@@ -108,3 +108,4 @@ npm run build
 ## License
 
 MIT
+[![npm version](https://img.shields.io/npm/v/docmost-cli.svg)](https://npmjs.com/package/docmost-cli)

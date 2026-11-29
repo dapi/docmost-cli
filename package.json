@@ -57,3 +57,26 @@
     "vitest": "^4.0.18"
   }
 }
+  "name": "docmost-cli",
+  "version": "2.2.0",
+  "description": "Command-line interface for Docmost workspace management",
+  "main": "src/index.ts",
+  "bin": {
+    "docmost-cli": "src/index.ts"
+  },
+  "keywords": [
+    "docmost",
+    "workspace",
+    "cli",
+    "api",
+    "documentation"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dapi/docmost-cli.git"
+  },
+  "files": [
+    "src",
+    "index.ts",
+    "README.md"
+  ]
